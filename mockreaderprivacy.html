@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy &amp; App Documentation — Mock Reader | Powered by Laxoshedu</title>
+    <style>
+        :root {
+            --gold-50: #fefce8;
+            --gold-100: #fef9c3;
+            --gold-200: #fef08a;
+            --gold-400: #facc15;
+            --gold-500: #eab308;
+            --gold-600: #ca8a04;
+            --amber-700: #b45309;
+            --indigo-600: #4f46e5;
+            --indigo-700: #3730a3;
+            --slate-900: #0f172a;
+            --slate-800: #1e293b;
+            --slate-600: #475569;
+            --slate-500: #64748b;
+            --slate-200: #e2e8f0;
+            --slate-100: #f1f5f9;
+            --bg: #f8fafc;
+            --surface: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: radial-gradient(circle at top right, #fef9c3 0%, #f8fafc 38%, #f1f5f9 100%);
+            color: var(--slate-900);
+            line-height: 1.7;
+            padding: 28px 16px 56px;
+        }
+
+        .wrapper {
+            max-width: 960px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        /* Hero Header */
+        .hero-card {
+            background: linear-gradient(135deg, #facc15 0%, #eab308 55%, #d97706 100%);
+            border-radius: 22px;
+            padding: 32px 32px 28px;
+            color: var(--slate-900);
+            box-shadow: 0 18px 36px -12px rgba(202, 138, 4, 0.35);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-card::after {
+            content: "";
+            position: absolute;
+            right: -50px;
+            top: -50px;
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.22);
+            pointer-events: none;
+        }
+
+        .brand-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .brand-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(15, 23, 42, 0.88);
+            color: #fef08a;
+            font-size: 12.5px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            box-shadow: 0 4px 10px rgba(15, 23, 42, 0.15);
+        }
+
+        .updated-pill {
+            background: rgba(255, 255, 255, 0.78);
+            color: var(--slate-900);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 999px;
+        }
+
+        .hero-card h1 {
+            font-size: 29px;
+            font-weight: 800;
+            line-height: 1.25;
+            color: var(--slate-900);
+            margin-bottom: 8px;
+        }
+
+        .hero-card p.subtitle {
+            font-size: 15.5px;
+            color: rgba(15, 23, 42, 0.86);
+            max-width: 740px;
+            font-weight: 500;
+        }
+
+        /* Navigation Bar */
+        .nav-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(15, 23, 42, 0.14);
+        }
+
+        .nav-bar a {
+            text-decoration: none;
+            font-size: 13.5px;
+            font-weight: 700;
+            padding: 9px 16px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.92);
+            color: var(--slate-900);
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+            transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+        }
+
+        .nav-bar a:hover {
+            background: var(--slate-900);
+            color: #fef08a;
+            transform: translateY(-1px);
+        }
+
+        /* Content Sections */
+        section.doc-card {
+            background: var(--surface);
+            border: 1px solid var(--slate-200);
+            border-radius: 20px;
+            padding: 28px 30px;
+            box-shadow: 0 10px 25px -8px rgba(15, 23, 42, 0.06);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--gold-100);
+        }
+
+        .section-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--gold-200), var(--gold-400));
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 10px rgba(234, 179, 8, 0.25);
+        }
+
+        .section-header h2 {
+            font-size: 21px;
+            font-weight: 800;
+            color: var(--slate-900);
+        }
+
+        section.doc-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--slate-800);
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+
+        section.doc-card p {
+            color: var(--slate-600);
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        /* Feature Grid */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .feature-item {
+            background: var(--bg);
+            border: 1px solid var(--slate-200);
+            border-radius: 14px;
+            padding: 16px 18px;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .feature-item:hover {
+            border-color: var(--gold-500);
+            transform: translateY(-2px);
+        }
+
+        .feature-item strong {
+            display: block;
+            color: var(--slate-900);
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .feature-item span {
+            color: var(--slate-600);
+            font-size: 13.8px;
+            line-height: 1.55;
+            display: block;
+        }
+
+        ul.doc-list {
+            margin: 8px 0 14px 20px;
+            color: var(--slate-600);
+            font-size: 14.8px;
+        }
+
+        ul.doc-list li {
+            margin-bottom: 8px;
+        }
+
+        code {
+            background: var(--gold-100);
+            color: #854d0e;
+            padding: 2px 6px;
+            border-radius: 5px;
+            font-size: 13.5px;
+            font-weight: 600;
+        }
+
+        /* Styled Table */
+        .table-wrap {
+            overflow-x: auto;
+            border-radius: 14px;
+            border: 1px solid var(--slate-200);
+            margin: 14px 0 16px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th, td {
+            padding: 12px 14px;
+            text-align: left;
+            vertical-align: top;
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        th {
+            background: var(--slate-900);
+            color: #fef08a;
+            font-weight: 700;
+            font-size: 13.5px;
+            letter-spacing: 0.2px;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:nth-child(even) td {
+            background: #fafafa;
+        }
+
+        td {
+            color: var(--slate-600);
+        }
+
+        /* Callout & Contact Card */
+        .callout {
+            background: var(--gold-50);
+            border: 1px solid var(--gold-200);
+            border-left: 5px solid var(--gold-500);
+            padding: 14px 18px;
+            border-radius: 12px;
+            color: #713f12;
+            font-size: 14.2px;
+            margin: 16px 0 4px;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            border-radius: 16px;
+            padding: 20px 22px;
+            margin-top: 16px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 14px;
+        }
+
+        .contact-field small {
+            display: block;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 0.8px;
+            color: #facc15;
+            font-weight: 700;
+            margin-bottom: 3px;
+        }
+
+        .contact-field span {
+            font-size: 14.5px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        /* Footer */
+        footer.page-footer {
+            background: var(--surface);
+            border: 1px solid var(--slate-200);
+            border-radius: 16px;
+            padding: 18px 22px;
+            text-align: center;
+            color: var(--slate-600);
+            font-size: 13.5px;
+        }
+
+        footer.page-footer strong {
+            color: var(--slate-900);
+        }
+
+        @media (max-width: 600px) {
+            .hero-card,
+            section.doc-card {
+                padding: 22px 18px;
+            }
+
+            .hero-card h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- HERO HEADER -->
+    <header class="hero-card">
+        <div class="brand-row">
+            <span class="brand-pill">✨ Powered by Laxoshedu</span>
+            <span class="updated-pill">Updated: November 28, 2026</span>
+        </div>
+        <h1>Mock Reader — Privacy Policy &amp; App Documentation</h1>
+        <p class="subtitle">
+            Official privacy policy, user guide, punctuation pacing reference, and Google Play Store documentation for <strong>Mock Reader</strong>, powered by <strong>Laxoshedu</strong>.
+        </p>
+        <nav class="nav-bar" aria-label="Page navigation">
+            <a href="#privacy-policy">🛡️ Privacy Policy</a>
+            <a href="#user-guide">📘 App Features &amp; Guide</a>
+            <a href="#punctuation-rules">⏸️ Punctuation Pauses</a>
+            <a href="#store-docs">📱 Play Store &amp; Safety</a>
+        </nav>
+    </header>
+
+    <!-- 1. PRIVACY POLICY -->
+    <section id="privacy-policy" class="doc-card">
+        <div class="section-header">
+            <span class="section-icon">🛡️</span>
+            <h2>Privacy Policy</h2>
+        </div>
+        <p>
+            <strong>Mock Reader</strong> (developed and published under <strong>Laxoshedu</strong>) is built with a privacy-first, offline-capable architecture. Your reading passages, pasted study notes, and preferences stay directly on your device—we do not collect, harvest, sell, or upload your text content to any external Laxoshedu servers.
+        </p>
+
+        <h3>1. Local On-Device Storage</h3>
+        <ul class="doc-list">
+            <li><strong>Saved Notes Library:</strong> Any notes you create or save in <strong>Mock Reader</strong> (including titles, rich-text formatting, word counts, and timestamps) are stored exclusively in your browser or mobile app WebView local storage (<code>localStorage</code>). You can delete any saved note at any time with one tap.</li>
+            <li><strong>Reader Preferences:</strong> Controls such as speech speed, Word vs. Sentence highlight mode, Mute Voice practice toggle, accent profile, and word-stress mode remain locally on your device.</li>
+        </ul>
+
+        <h3>2. Speech Engine &amp; Offline Operation</h3>
+        <ul class="doc-list">
+            <li><strong>Device Text-to-Speech (TTS):</strong> Voice playback in <strong>Mock Reader</strong> uses your device's built-in browser or Android system Text-to-Speech engine. No Laxoshedu account, login, email sign-up, or cloud sync is required to use any feature.</li>
+            <li><strong>Zero Tracking or Ads SDKs:</strong> <strong>Mock Reader</strong> contains no third-party advertising trackers or behavioral analytics scripts monitoring what you read or type.</li>
+        </ul>
+
+        <h3>3. Safe for Students &amp; Educators</h3>
+        <p>
+            Designed for learners, teachers, and everyday readers, <strong>Mock Reader</strong> operates cleanly without collecting personal identifiers, contacts, location data, or student reading logs.
+        </p>
+
+        <h3>4. Developer &amp; Support Contact</h3>
+        <p>
+            For questions, feedback, or support regarding this Privacy Policy or the <strong>Mock Reader</strong> app by <strong>Laxoshedu</strong>, please reach out using the contact details below:
+        </p>
+
+        <div class="contact-card">
+            <div class="contact-field">
+                <small>Organization / Brand</small>
+                <span>Laxoshedu</span>
+            </div>
+            <div class="contact-field">
+                <small>Developer</small>
+                <span>Ranaganath Gari Santhosh</span>
+            </div>
+            <div class="contact-field">
+                <small>Email Support</small>
+                <span>santhoshrgg2@gmail.com</span>
+            </div>
+            <div class="contact-field">
+                <small>WhatsApp Support</small>
+                <span>+91 7093636625</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. USER & FEATURE GUIDE -->
+    <section id="user-guide" class="doc-card">
+        <div class="section-header">
+            <span class="section-icon">📘</span>
+            <h2>App Features &amp; User Guide</h2>
+        </div>
+        <p>
+            Everything inside <strong>Mock Reader</strong> is crafted to keep reading smooth, expressive, and synchronized across both mobile phones/tablets and desktop browsers.
+        </p>
+
+        <div class="feature-grid">
+            <div class="feature-item">
+                <strong>🎯 Exact Word &amp; Sentence Highlight</strong>
+                <span>Follow along with precision single-word highlighting or toggle <b>Sentence Highlight</b> to illuminate the entire active sentence cleanly without layout shifts.</span>
+            </div>
+            <div class="feature-item">
+                <strong>🔇 Mute Voice Practice Mode</strong>
+                <span>Turn on <b>Mute Voice</b> to silence audio while keeping timed highlighting and punctuation pauses running—perfect for speaking and pronunciation practice.</span>
+            </div>
+            <div class="feature-item">
+                <strong>🌍 Accents &amp; Word Stress</strong>
+                <span>Switch between American, Indian, British, Australian, or device voices, and adjust word articulation with <b>Natural</b>, <b>Strong</b>, or <b>Clear</b> stress modes.</span>
+            </div>
+            <div class="feature-item">
+                <strong>👆 Tap to Jump &amp; Double-Tap Word</strong>
+                <span>Single-click or tap any word to jump straight to that position; double-click or double-tap any single word to hear only that word pronounced.</span>
+            </div>
+            <div class="feature-item">
+                <strong>📝 Rich Text Paste &amp; Formatting</strong>
+                <span>Paste formatted notes with bold, italic, underline, and bullet lists preserved cleanly without vertical scroll drift.</span>
+            </div>
+            <div class="feature-item">
+                <strong>💾 Offline Saved Notes</strong>
+                <span>Save unlimited passages with custom titles using the <b>Save</b> button and reload them anytime from <b>Saved Notes</b>.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PUNCTUATION PAUSE RULES -->
+    <section id="punctuation-rules" class="doc-card">
+        <div class="section-header">
+            <span class="section-icon">⏸️</span>
+            <h2>Punctuation Pacing Rules</h2>
+        </div>
+        <p>
+            Unlike basic readers that rush through symbols or speak punctuation names aloud, the <strong>Mock Reader</strong> engine (powered by <strong>Laxoshedu</strong>) filters decorative punctuation from speech while inserting natural, speed-scaled pauses across mobile WebView and desktop browsers:
+        </p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Punctuation Symbols</th>
+                        <th>Reading Pause Behavior</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>.</code> &nbsp; <code>?</code> &nbsp; <code>!</code></td>
+                        <td>Full sentence-ending pause for clear separation between statements, questions, and exclamations.</td>
+                    </tr>
+                    <tr>
+                        <td><code>...</code> &nbsp; <code>…</code></td>
+                        <td>Extended ellipsis pause for dramatic or trailing thoughts.</td>
+                    </tr>
+                    <tr>
+                        <td><code>,</code> &nbsp; <code>;</code> &nbsp; <code>:</code></td>
+                        <td>Natural clause, list, and introductory pause without breaking sentence flow.</td>
+                    </tr>
+                    <tr>
+                        <td><code>-</code> &nbsp; <code>&ndash;</code> &nbsp; <code>&mdash;</code></td>
+                        <td>Short rhythmic pause around dashes and hyphenated breaks.</td>
+                    </tr>
+                    <tr>
+                        <td><code>( )</code> &nbsp; <code>[ ]</code> &nbsp; <code>{ }</code></td>
+                        <td>Brief boundary pause entering and exiting parenthetical notes.</td>
+                    </tr>
+                    <tr>
+                        <td><code>" "</code> &nbsp; <code>' '</code> &nbsp; <code>/</code> &nbsp; <code>*</code> &nbsp; <code>_</code></td>
+                        <td>Clean symbol filtering with brief phrasing pause while preserving natural word apostrophes (such as <em>don't</em> or <em>it's</em>).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="callout">
+            <strong>Cross-Device Consistency:</strong> Clause segmentation and timed fallback tracking ensure that punctuation pauses and word highlighting stay reliable even on mobile TTS engines that omit native word-boundary events.
+        </div>
+    </section>
+
+    <!-- 4. GOOGLE PLAY STORE & DATA SAFETY -->
+    <section id="store-docs" class="doc-card">
+        <div class="section-header">
+            <span class="section-icon">📱</span>
+            <h2>Google Play Store &amp; Data Safety Summary</h2>
+        </div>
+
+        <h3>Store Listing Summary</h3>
+        <ul class="doc-list">
+            <li><strong>App Title:</strong> Mock Reader</li>
+            <li><strong>Developer / Publisher:</strong> Laxoshedu</li>
+            <li><strong>Short Description:</strong> Mock Reader lets you read rich text with punctuation pauses, word &amp; sentence highlights, accents, word stress, mute practice mode, and saved notes.</li>
+        </ul>
+
+        <h3>Google Play Data Safety Declaration Reference</h3>
+        <ul class="doc-list">
+            <li><strong>Does this app collect or share any required user data types?</strong> No. All notes, pasted text, and preferences are stored locally on the user's device.</li>
+            <li><strong>Is all user data encrypted in transit?</strong> Not applicable for app storage because no user notes or personal data are transmitted to external servers.</li>
+            <li><strong>Can users request that data be deleted?</strong> Yes—users can delete individual notes directly inside <strong>Saved Notes</strong> or clear app storage on their device at any time.</li>
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="page-footer">
+        &copy; 2026 <strong>Laxoshedu</strong> &bull; <strong>Mock Reader</strong> &bull; All Rights Reserved
+    </footer>
+</div>
+
+</body>
+</html>
