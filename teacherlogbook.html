@@ -180,12 +180,13 @@
   .cs-copy:hover{background:var(--brand-50);border-color:var(--brand-300,#93c5fd);color:var(--brand-800)}
   .cs-copy.done{background:var(--emerald-100);border-color:#a7f3d0;color:var(--emerald-700)}
 
-  /* Email shown as plain text: visible, selectable, not a link */
-  .email{
-    font-family:var(--mono);font-size:.94em;font-weight:700;color:var(--slate-900);
-    background:var(--slate-100);border:1px solid var(--slate-200);border-radius:5px;
-    padding:1px 6px;user-select:all;-webkit-user-select:all;word-break:break-all;
+  /* Contact form link: full URL stays visible, never hidden behind text */
+  .url{
+    font-family:var(--mono);font-size:.9em;font-weight:700;color:var(--brand-800);
+    background:var(--brand-50);border:1px solid var(--brand-200);border-radius:5px;
+    padding:1px 6px;word-break:break-all;text-decoration:none;
   }
+  .url:hover{background:var(--brand-100);text-decoration:underline}
 
   /* ---------- Footer ---------- */
   footer.site{
@@ -272,7 +273,7 @@
       <div class="meta-pill"><b>Last updated</b><span>29 November 2026</span></div>
       <div class="meta-pill"><b>Applies to</b><span>Teacher's Day Book (Android)</span></div>
       <div class="meta-pill"><b>Published by</b><span>Laxoshedu</span></div>
-      <div class="meta-pill"><b>Contact (email)</b><span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2053414e54484f53485247471260474d41494c0e434f4d">[email&#160;protected]</a></span></div>
+      <div class="meta-pill"><b>Contact form</b><span><a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a></span></div>
     </div>
   </div>
 </header>
@@ -309,7 +310,8 @@
 
     <div class="toolbar">
       <button class="btn primary" onclick="window.print()">🖨 Print / Save as PDF</button>
-      <button class="btn" id="copyemail" data-email="santhoshrgg2@gmail.com">⧉ Copy email address</button>
+      <button class="btn" id="copyemail" data-copy="https://dailyquizzer.in/contactform/">⧉ Copy contact link</button>
+      <a class="btn" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">Open contact form ↗</a>
       <a class="btn" href="#contact">Jump to contact details</a>
     </div>
 
@@ -344,7 +346,7 @@
       <p>
         The App is developed and published by <strong>Laxoshedu</strong> (the "Organisation"),
         which is the data controller for any limited processing described in this policy.
-        Contact: <span class="email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3241535c465a5d415a4055550072555f535b5e1c515d5f">[email&#160;protected]</a></span>.
+        For any privacy question, use our contact form: <a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a>.
       </p>
 
       <h3 class="sec">1.2 Information we collect</h3>
@@ -405,9 +407,13 @@
 
       <h3 class="sec">1.3 The only time we receive anything from you</h3>
       <p>
-        If you choose to email us (for example a bug report or a privacy question), we receive the
-        message and the email address you send it from. We use that solely to reply to you, and we
-        keep it only as long as needed to handle your query. We do not add you to any mailing list.
+        The App itself never sends us your logbook. The only way information reaches us is if you
+        choose to submit our <strong>contact form</strong> at <a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a> — for example to report a bug or
+        ask a privacy question. In that case we receive whatever you type in the form (such as your
+        message and, if you provide it, a reply address). We use it only to answer you, keep it only
+        as long as needed to handle your query, and never add you to a mailing list or use it for
+        marketing. The contact form is operated on our behalf; please do not paste confidential
+        student or school records into it.
       </p>
 
       <h3 class="sec" id="data-we-handle">1.4 What the App does with the content you enter</h3>
@@ -500,7 +506,7 @@
         <li>
           <strong>Legal requests.</strong> Because we hold no user data, we have nothing to disclose
           in response to a request about your logbook content. We may disclose information you sent
-          us directly by email if required by applicable law.
+          us directly through the contact form if required by applicable law.
         </li>
       </ul>
 
@@ -524,8 +530,8 @@
         directed to children and we do not knowingly collect any information from children. Because
         the App collects no personal data from anyone, no personal data of children is gathered
         through it. If a teacher records class or section names in the App, that text stays on the
-        teacher's own device. If you believe a child has sent us personal information by email,
-        contact us and we will delete it.
+        teacher's own device. If you believe a child has sent us personal information through our
+        contact form, write to us using the same form and we will delete it.
       </p>
 
       <h3 class="sec">1.10 Security</h3>
@@ -552,14 +558,14 @@
       <p>
         Because we do not hold your data, we usually cannot action these requests on your behalf —
         the controls are in your hands. If you have a question, write to
-        <span class="email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6112000f15090e12091306065321060c00080d4f020e0c">[email&#160;protected]</a></span> and we will help.
+        use our contact form at <a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a> and we will help.
       </p>
 
       <h3 class="sec">1.12 International users</h3>
       <p>
         The App does not transfer your logbook across borders because it never leaves your device.
-        The only cross-border element is an email you choose to send us, which may be processed by
-        your and our email providers in other countries.
+        The only cross-border element is a message you choose to send through the contact form,
+        which may be processed by the form's hosting provider in another country.
       </p>
 
       <h3 class="sec">1.13 Sensitive records and school policy</h3>
@@ -699,7 +705,7 @@
         <li>
           Refunds for Play purchases are handled under
           <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener" target="_blank">Google Play's refund policy</a>.
-          You can also contact us at <span class="email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4f3c2e213b27203c273d28287d0f28222e2623612c2022">[email&#160;protected]</a></span> and we will help where we can.
+          You can also reach us through our contact form (<a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a>) and we will help where we can.
         </li>
         <li>The App needs no internet connection, so no data charges arise from its own operation. Any charges from your network provider are your own.</li>
       </ul>
@@ -820,7 +826,7 @@
         </div>
       </div>
 
-      <!-- Simple, plain-text contact details. Nothing hidden, nothing clickable. -->
+      <!-- Simple contact details. The form URL is always shown in full, never hidden behind link text. -->
       <div class="contact-simple">
         <div class="cs-row">
           <span class="cs-key">Organisation</span>
@@ -831,13 +837,9 @@
           <span class="cs-val">Teacher's Day Book &amp; Professional Management Logbook (Android)</span>
         </div>
         <div class="cs-row">
-          <span class="cs-key">Contact email</span>
-          <span class="cs-val email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a9dac8c7ddc1c6dac1dbcece9be9cec4c8c0c587cac6c4">[email&#160;protected]</a></span>
-          <button class="cs-copy" data-email="santhoshrgg2@gmail.com" title="Copy email">Copy</button>
-        </div>
-        <div class="cs-row">
-          <span class="cs-key">Contact person</span>
-          <span class="cs-val">Santhosh (Laxoshedu)</span>
+          <span class="cs-key">Contact form</span>
+          <span class="cs-val"><a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a></span>
+          <button class="cs-copy" data-copy="https://dailyquizzer.in/contactform/" title="Copy link">Copy</button>
         </div>
         <div class="cs-row">
           <span class="cs-key">Response time</span>
@@ -846,23 +848,22 @@
       </div>
 
       <div class="callout">
-        <span class="tag">How to write to us</span>
-        Email <span class="email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="46352728322e29352e3421217406212b272f2a6825292b">[email&#160;protected]</a></span> with the subject line
-        <strong>"Teacher's Day Book — Support"</strong> or
-        <strong>"Teacher's Day Book — Grievance"</strong>, and mention your device model and
-        Android version. That is the only contact channel for this App.
+        <span class="tag">How to reach us</span>
+        Open the contact form at <a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a> and select <strong>"Support"</strong> or
+        <strong>"Grievance"</strong> as the subject, then mention your device model and Android
+        version. The contact form is the only contact channel for this App — we do not publish an
+        email address. If the form does not load, please try again later.
       </div>
 
       <h3 class="sec">9.1 Grievance redressal (India)</h3>
       <p>
         As required by the Information Technology Act, 2000, the Information Technology
         (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 and applicable consumer
-        protection rules, the grievance contact is published above: <strong>Laxoshedu</strong>,
-        contact person <strong>Santhosh</strong>, email <span class="email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b0c3d1dec4d8dfc3d8c2d7d782f0d7ddd1d9dc9ed3dfdd">[email&#160;protected]</a></span>.
-        Please include:
+        protection rules, the grievance channel is published above: <strong>Laxoshedu</strong>,
+        via our contact form at <a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a>. Please include:
       </p>
       <ul>
-        <li>your name and a way to contact you;</li>
+        <li>your name and a way to reply to you;</li>
         <li>the App version and your device model / Android version;</li>
         <li>a clear description of the issue, with screenshots if helpful.</li>
       </ul>
@@ -889,8 +890,8 @@
       <div class="callout emerald">
         <span class="tag">Summary</span>
         Teacher's Day Book is published by <strong>Laxoshedu</strong>. It keeps your logbook on your
-        own device, collects nothing, shares nothing and needs no account. For any question, write to
-        <span class="email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d4a7b5baa0bcbba7bca6b3b3e694b3b9b5bdb8fab7bbb9">[email&#160;protected]</a></span>.
+        own device, collects nothing, shares nothing and needs no account. For any question, use our
+        contact form: <a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a>.
       </div>
     </section>
 
@@ -905,7 +906,7 @@
       © 2026 <strong>Laxoshedu</strong>. All rights reserved. &nbsp;•&nbsp; Version 1.0 &nbsp;•&nbsp; Last updated 29 November 2026
     </div>
     <div>
-      Contact: <span class="email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a0d3c1ced4c8cfd3c8d2c7c792e0c7cdc1c9cc8ec3cfcd">[email&#160;protected]</a></span><br>
+      Contact form: <a class="url" href="https://dailyquizzer.in/contactform/" target="_blank" rel="noopener">https://dailyquizzer.in/contactform/</a><br>
       <a href="#privacy">Privacy Policy</a> &nbsp;•&nbsp; <a href="#terms">Terms of Use</a> &nbsp;•&nbsp; <a href="#contact">Contact</a>
     </div>
   </div>
@@ -913,7 +914,7 @@
 
 <button class="backtop" id="backtop" aria-label="Back to top">↑</button>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
   /* Highlight the current section in the sidebar + show a back-to-top button.
      No tracking, no network requests. */
   (function () {
@@ -939,9 +940,9 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
-    /* Copy the email address to the clipboard (no mail client, no tracking). */
+    /* Copy the contact form link to the clipboard (no tracking). */
     function copyEmail(btn) {
-      var addr = btn.getAttribute('data-email');
+      var addr = btn.getAttribute('data-copy');
       var done = function () {
         var prev = btn.textContent;
         btn.textContent = 'Copied';
@@ -963,5 +964,5 @@
     });
   })();
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a623295b2ae9162a',t:'MTc5NTk3MTU1Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a623295b2ae9162a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62337b189d70fac',t:'MTc5NTk3MjEzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62337b189d70fac',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
